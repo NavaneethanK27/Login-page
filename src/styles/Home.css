@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.home-container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    width:400px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.card h1{
+    color:#333;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+.button-group{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+
+.button-group button{
+    width:140px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.login-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
+
+.register-btn{
+    background:#a1e9d1;
+    color:white;
+}
+
+.register-btn:hover{
+    background:#059669;
+    transform:translateY(-3px);
+}
+
+.button-group button:active{
+    transform:scale(0.96);
+}
